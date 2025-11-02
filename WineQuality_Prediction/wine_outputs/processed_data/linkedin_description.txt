@@ -1,0 +1,1 @@
+Completed Wine Quality Prediction (Proposal Level 2): Data cleaning, EDA, RandomForest/SVC/SGD models, model comparison and Excel report. GitHub link: [add_here]

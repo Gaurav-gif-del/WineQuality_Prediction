@@ -1,0 +1,5 @@
+Alcohol tends to be higher for higher quality wines.
+Volatile acidity negatively correlates with quality.
+RandomForest gave strong performance for multi-class prediction.
+Feature engineering (acidity_ratio) added minor improvement.
+Combining charts + pivot outputs improves stakeholder presentation.
